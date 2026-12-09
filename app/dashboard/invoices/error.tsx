@@ -1,6 +1,8 @@
 'use client';
  
 import { useEffect } from 'react';
+import { Metadata } from 'next';
+
  
 export default function Error({
   error,
@@ -29,3 +31,7 @@ export default function Error({
     </main>
   );
 }
+
+export const metadata: Metadata = {
+  title: 'Invoices',
+};
